@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Habit Tracker Guide",
+    "slug": "expo-habit-tracker-guide",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "web": { "bundler": "metro" }
+  }
+}
